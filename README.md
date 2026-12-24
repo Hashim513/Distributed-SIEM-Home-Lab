@@ -108,7 +108,7 @@ We used Wireshark to examine network traffic and understand how computers commun
 We used tcpdump to capture network traffic directly from the Ubuntu terminal. This helped us understand how to collect packets using command-line tools and examine them later in Wireshark.
 
 ### 5. SIEM and Endpoint Monitoring
-We learned how a SIEM collects and organizes security logs from other devices. By connecting our Ubuntu machines through Tailscale,
+We learned how a SIEM collects and organizes security logs from other devices. By connecting our Ubuntu machines through Tailscale.
 
 
 ## Contributors
