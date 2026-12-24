@@ -115,7 +115,7 @@ We learned how a SIEM collects and organizes security logs from other devices. B
 
 This project was developed collaboratively by two cybersecurity students.
 
-- **Hashim Akbar(https://github.com/Hashim513)** — SIEM server setup, Wazuh configuration, security monitoring, and troubleshooting.
-- **Rayhan Iqbal(https://github.com/RayhanIqbal1)** — Ubuntu endpoint setup, Wazuh agent configuration, SSH monitoring, and network traffic analysis.
+- **Hashim Akbar(https://github.com/Hashim513)** — Set up the Wazuh SIEM server, configured security monitoring, and managed the dashboard.
+- **Rayhan Iqbal(https://github.com/RayhanIqbal1)** — Set up the Ubuntu endpoint, installed the Wazuh agent, and analyzed network traffic using Wireshark.
 
-We worked together to configure Tailscale networking, investigate security alerts, and document our findings.
+We worked together to connect both computers through Tailscale, troubleshoot issues, and investigate security activity.
