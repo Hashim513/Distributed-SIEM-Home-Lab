@@ -109,3 +109,13 @@ We used tcpdump to capture network traffic directly from the Ubuntu terminal. Th
 
 ### 5. SIEM and Endpoint Monitoring
 We learned how a SIEM collects and organizes security logs from other devices. By connecting our Ubuntu machines through Tailscale,
+
+
+## Contributors
+
+This project was developed collaboratively by two cybersecurity students.
+
+- **Hashim Akbar(https://github.com/Hashim513)** — SIEM server setup, Wazuh configuration, security monitoring, and troubleshooting.
+- **Rayhan Iqbal(https://github.com/RayhanIqbal1)** — Ubuntu endpoint setup, Wazuh agent configuration, SSH monitoring, and network traffic analysis.
+
+We worked together to configure Tailscale networking, investigate security alerts, and document our findings.
