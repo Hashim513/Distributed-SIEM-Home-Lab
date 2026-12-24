@@ -76,6 +76,26 @@ MacBook 2 (8 GB RAM)
 
 **Result:** Used the MITRE ATT&CK framework to better understand different types of security activity and how they relate to potential cyberattacks.
 
+## Key Findings & Lessons Learned
+
+### 1. SSH Authentication Monitoring
+We learned how to track SSH login attempts using Wazuh. By reviewing the logs, we saw how failed and successful login attempts can help identify suspicious activity.
+
+### 2. File Integrity Monitoring
+We used Wazuh to detect when files were modified or deleted. This helped us understand how file monitoring can identify unexpected changes that could be a security concern.
+
+### 3. Network Traffic Analysis
+Using Wireshark and tcpdump, we analyzed network traffic between computers. We examined TCP connections and encrypted traffic to better understand how data travels across a network.
+
+### 4. SIEM and Endpoint Monitoring
+We learned how a SIEM collects and organizes security logs from other devices. By connecting our Ubuntu machines through Tailscale, we were able to monitor an endpoint across different networks.
+
+### 5. Challenges and Troubleshooting
+Throughout the lab, we faced challenges with software installation, network settings, and connecting the Wazuh agent. Solving these problems helped us improve our Linux troubleshooting and networking skills.
+
+### 6. Overall Takeaway
+This project gave us hands-on experience with security monitoring and threat detection. We learned how to collect logs, investigate alerts, and use cybersecurity tools to better understand potential security threats.
+
 ## Skills Demonstrated
 
 SIEM administration • Linux security • Log analysis • Endpoint monitoring • Network traffic analysis • Threat detection • Security documentation
