@@ -38,9 +38,25 @@ MacBook 1 (24 GB RAM)
 MacBook 2 (8 GB RAM)
 ```
 
-## Screenshots
+## Screenshots & Lab Evidence
 
-Screenshots of the SIEM dashboard, security findings, file integrity monitoring, and network traffic analysis are available in the `screenshots/` folder.
+### 1. Wazuh SIEM Dashboard
+![Wazuh SIEM Dashboard](screenshots/03-siem-overview.png)
+
+### 2. Active Wazuh Agent
+![Wazuh Agent Monitoring](screenshots/02-active-wazuh-agent.png)
+
+### 3. SSH Authentication Monitoring
+![SSH Authentication Findings](screenshots/04-ssh-authentication-findings.png)
+
+### 4. File Integrity Monitoring
+![File Modification Detection](screenshots/09-fim-modification-detection.png)
+
+### 5. Network Traffic Analysis
+![Wireshark Traffic Analysis](screenshots/16-wireshark-syn-filter.png)
+
+### 6. MITRE ATT&CK Analysis
+![MITRE ATT&CK Dashboard](screenshots/24-mitre-attack-dashboard.png)
 
 ## Skills Demonstrated
 
