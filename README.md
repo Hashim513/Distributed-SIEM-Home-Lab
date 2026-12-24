@@ -1,3 +1,98 @@
+# Distributed SIEM Home Lab
+
+**Wazuh 5.0 | Ubuntu Server | Tailscale | Wireshark | MITRE ATT&CK**
+
+## Project Overview
+
+We built a distributed Security Information and Event Management (SIEM) home lab using two Ubuntu ARM64 virtual machines running on separate MacBooks.
+
+We installed Wazuh 5.0 to monitor security activity and connected both virtual machines across different networks using Tailscale. This project allowed us to gain hands-on experience with security monitoring, log analysis, and network traffic investigation.
+
+## Technologies Used
+
+- **Wazuh 5.0:** SIEM, security alerts, and endpoint monitoring
+- **Ubuntu Server 24.04:** Operating system for the server and endpoint
+- **UTM:** Virtualization on Apple Silicon Macs
+- **Tailscale:** Secure connection between different networks
+- **Wireshark:** Network packet analysis
+- **tcpdump:** Network traffic capture
+- **MITRE ATT&CK:** Understanding and classifying security activity
+- **SSH:** Remote access and authentication monitoring
+
+## Lab Architecture
+
+The lab consists of two Ubuntu virtual machines connected through a private Tailscale network.
+
+```text
+MacBook 1 (24 GB RAM)
+    Ubuntu Server VM
+    Wazuh Manager + Indexer + Dashboard
+                 |
+            Tailscale VPN
+                 |
+    Ubuntu Endpoint VM
+    Wazuh Agent
+MacBook 2 (8 GB RAM)
+```
+
+## Project Implementation
+
+1. **SIEM Deployment:** Installed and configured Wazuh 5.0 on Ubuntu Server.
+2. **Network Security:** Connected two Ubuntu virtual machines using Tailscale and configured network access rules.
+3. **Endpoint Monitoring:** Installed a Wazuh agent to monitor security activity on the remote Ubuntu endpoint.
+4. **SSH Monitoring:** Reviewed SSH login activity and security alerts.
+5. **File Integrity Monitoring:** Monitored file modifications and deletions using Wazuh.
+6. **Network Analysis:** Captured and analyzed network traffic using tcpdump and Wireshark.
+7. **MITRE ATT&CK:** Reviewed security events and their related ATT&CK classifications.
+
+## Screenshots & Lab Evidence
+
+### 1. Wazuh SIEM Dashboard
+
+![Wazuh SIEM Dashboard](screenshots/03-siem-overview.png)
+
+**Result:** Set up Wazuh 5.0 to monitor an Ubuntu computer. The dashboard shows security alerts, file monitoring activity, and possible security threats.
+
+### 2. Active Wazuh Agent
+
+![Wazuh Agent Monitoring](screenshots/02-active-wazuh-agent.png)
+
+**Result:** Connected a second Ubuntu computer to our SIEM server using Tailscale, allowing us to monitor its security activity remotely.
+
+### 3. SSH Authentication Monitoring
+
+![SSH Authentication Findings](screenshots/04-ssh-authentication-findings.png)
+
+**Result:** Monitored SSH login attempts and reviewed security alerts to identify successful and failed login activity.
+
+### 4. File Integrity Monitoring
+
+![File Modification Detection](screenshots/09-fim-modification-detection.png)
+
+**Result:** Used Wazuh to detect changes made to files, showing how security tools can identify unexpected file modifications.
+
+### 5. Wireshark — TCP Connection Analysis
+
+![Wireshark TCP Analysis](screenshots/16-wireshark-syn-filter.png)
+
+**Result:** Used Wireshark to examine network traffic and understand how computers establish connections and communicate.
+
+### 6. Wireshark — Encrypted Network Traffic
+
+![Wireshark TLS 1.3 Analysis](screenshots/18-wireshark-tls13-cipher-suite.png)
+
+**Result:** Examined encrypted network traffic using Wireshark to better understand how TLS helps protect data during communication.
+
+### 7. MITRE ATT&CK Analysis
+
+![MITRE ATT&CK Dashboard](screenshots/24-mitre-attack-dashboard.png)
+
+**Result:** Used the MITRE ATT&CK framework to better understand different types of security activity and how they relate to potential cyberattacks.
+
+### Additional Lab Screenshots
+
+More screenshots documenting our Wazuh configuration, SSH authentication monitoring, file integrity monitoring, Wireshark packet analysis, and network testing are available in the [screenshots folder](screenshots/).
+
 ## Key Findings & Lessons Learned
 
 ### 1. SSH Authentication Monitoring
@@ -13,10 +108,4 @@ We used Wireshark to examine network traffic and understand how computers commun
 We used tcpdump to capture network traffic directly from the Ubuntu terminal. This helped us understand how to collect packets using command-line tools and examine them later in Wireshark.
 
 ### 5. SIEM and Endpoint Monitoring
-We learned how a SIEM collects and organizes security logs from other devices. By connecting our Ubuntu machines through Tailscale, we were able to monitor an endpoint across different networks.
-
-### 6. Challenges and Troubleshooting
-Throughout the lab, we faced challenges with software installation, network settings, and connecting the Wazuh agent. Solving these problems helped us improve our Linux troubleshooting and networking skills.
-
-### 7. Overall Takeaway
-This project gave us hands-on experience with security monitoring, log analysis, and network traffic investigation. We learned how to use Wazuh, Wireshark, and tcpdump to better understand network activity and potential security threats.
+We learned how a SIEM collects and organizes security logs from other devices. By connecting our Ubuntu machines through Tailscale,
